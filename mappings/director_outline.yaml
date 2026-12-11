@@ -1,0 +1,17 @@
+# Synthetic sample. Director outline (DIR) -> the Introduction of the manual (template part1).
+doc_id: DIR
+title: Introduction to Program Integrity
+part: part1
+authority: [state-code-10-20, state-code-10-20-9, state-admin-rule-1]
+sections:
+  purpose_authority: ["DIR-0002..DIR-0003"]
+  independence: ["DIR-0004"]
+  objectives: ["DIR-0005..DIR-0006"]
+  standards_accountability: ["DIR-0007"]
+  organization: ["DIR-0008..DIR-0009"]
+  audit_types: ["DIR-0010"]
+  external_reporting: ["DIR-0011"]
+  feedback: ["DIR-0012"]
+  training: ["DIR-0013"]
+exclude:
+  - DIR-0001

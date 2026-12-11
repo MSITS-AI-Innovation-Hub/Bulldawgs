@@ -1,0 +1,23 @@
+# Synthetic sample. Quality Assurance draft (QA) -> division chapter.
+doc_id: QA
+title: Quality Assurance
+part: division
+authority: [state-code-10-20]
+sections:
+  overview: ["QA-0002"]
+  roles: ["QA-0003"]
+  authority: ["QA-0004"]
+  audit_types: ["QA-0005"]
+  feedback: ["QA-0012"]
+  training: ["QA-0013"]
+processes:
+  - id: surveys
+    name: Quality Assurance Surveys
+    fields:
+      objective: ["QA-0006"]
+      sampling: ["QA-0007"]
+      tools: ["QA-0008"]
+      steps: ["QA-0009..QA-0010"]
+      submission: ["QA-0011"]
+exclude:
+  - QA-0001

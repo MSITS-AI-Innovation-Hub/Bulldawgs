@@ -1,0 +1,13 @@
+# Synthetic sample glossary. Whole-word, case-sensitive replacements, longest first.
+replacements:
+  - {variant: "Personable Identifiable Information", canonical: "Personally Identifiable Information"}
+  - {variant: "Personal Identifiable Information", canonical: "Personally Identifiable Information"}
+  - {variant: "RECOMMENATIONS", canonical: "RECOMMENDATIONS"}
+  - {variant: "Field Service Unit", canonical: "Field Services Unit", flag: confirm_with_agency}
+  - {variant: "wavier", canonical: "waiver"}
+terms:
+  - {term: "Program Auditor", definition: "Auditor in the Program Evaluation division."}
+  - {term: "Internal Auditor", definition: "Auditor in the Internal Audit division."}
+  - {term: "QA Auditor", definition: "Auditor in the Quality Assurance division."}
+  - {term: "Compliance Reviewer", definition: "Reviewer in the Compliance Review division."}
+  - {term: "Director of Program Integrity", definition: "Head of the Office of Program Integrity."}

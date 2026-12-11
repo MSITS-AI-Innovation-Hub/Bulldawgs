@@ -1,0 +1,32 @@
+:root {
+  --font-family: 'Open Sans', sans-serif;
+  --text-xs: 0.75rem;
+  --text-compact: 0.8rem;
+  --text-sm: 0.85rem;
+  --text-base: 1rem;
+  --text-title: 2.25rem;
+  --text-section: 1.5rem;
+  --text-subheading: 0.9rem;
+  --navy: #003366;
+  --teal: #006680;
+  --gold: #d99b26;
+  --ink: #222222;
+  --muted: #59636e;
+  --disabled-surface: #e8ebee;
+  --draft-surface: #f3ebd9;
+  --reviewed-surface: #e2edf3;
+  --final-surface: #e3eee6;
+  --focus-on-navy: #85d5de;
+  --error: #9e2824;
+  --canvas: #f4f6f8;
+  --surface: #ffffff;
+  --border: #d9dfe5;
+  --control-border: #89939e;
+  --inverse-border: #ffffff66;
+  --radius-small: 4px;
+  --radius: 6px;
+  --radius-large: 16px;
+  --card-padding: 1.5rem;
+  --control-padding-block: 0.65rem;
+  --control-padding-inline: 0.75rem;
+}

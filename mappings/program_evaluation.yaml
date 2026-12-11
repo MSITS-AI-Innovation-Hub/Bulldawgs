@@ -1,0 +1,38 @@
+# Synthetic sample. Program Evaluation draft (PE) -> division chapter.
+doc_id: PE
+title: Program Evaluation
+part: division
+authority: [state-code-10-20-9]
+sections:
+  overview: ["PE-0002..PE-0003"]
+  authority: ["PE-0004"]
+  audit_types: ["PE-0005"]
+  feedback: ["PE-0020"]
+  training: ["PE-0021"]
+shared_steps:
+  routine_kickoff: ["PE-0006..PE-0008"]
+processes:
+  - id: program_a
+    name: Routine Case Review of Program A
+    fields:
+      objective: ["PE-0009"]
+      sampling: ["PE-0010"]
+      tools: ["PE-0011"]
+      steps: {ref: routine_kickoff}
+      submission: ["PE-0012"]
+  - id: program_b
+    name: Routine Case Review of Program B
+    fields:
+      objective: ["PE-0013"]
+      sampling: ["PE-0014"]
+      tools: ["PE-0015"]
+      steps: {ref: routine_kickoff}
+      submission: ["PE-0016"]
+  - id: specialty
+    name: Specialty Reviews
+    fields:
+      objective: ["PE-0017"]
+      sampling: not_applicable
+      steps: ["PE-0018..PE-0019"]
+exclude:
+  - PE-0001

@@ -1,0 +1,31 @@
+# Synthetic sample. Internal Audit draft (IA) -> division chapter.
+doc_id: IA
+title: Internal Audit
+part: division
+authority: [state-code-10-20-17, 2-cfr-200]
+sections:
+  overview: ["IA-0002"]
+  roles: ["IA-0003..IA-0004"]
+  authority: ["IA-0005"]
+  audit_types: ["IA-0006"]
+  feedback: ["IA-0018"]
+  training: ["IA-0019"]
+processes:
+  - id: consumer_satisfaction_calls
+    name: Consumer Satisfaction Calls
+    fields:
+      objective: ["IA-0007"]
+      sampling: ["IA-0008"]
+      tools: ["IA-0009"]
+      steps: ["IA-0010..IA-0014"]
+      submission: ["IA-0015"]
+      escalation: ["IA-0016"]
+  - id: routine_audits
+    name: Routine Audits
+    fields:
+      objective: ["IA-0017"]
+step_roles:
+  label: ["IA-0010"]
+  bullet: ["IA-0013..IA-0014"]
+exclude:
+  - IA-0001

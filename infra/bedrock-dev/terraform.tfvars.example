@@ -1,0 +1,9 @@
+# Copy to terraform.tfvars (gitignored) and adjust.
+# Turn generation on only after model access is confirmed with an authorized smoke test.
+generation_enabled = false
+
+# Browser origins allowed to call the chat API (local development plus your hosted frontend, if any).
+chat_allowed_origins = ["http://localhost:5173", "http://localhost:3000"]
+
+# Optional: IAM permissions boundary required by your sandbox account.
+# permissions_boundary_name = "ExampleBoundary"

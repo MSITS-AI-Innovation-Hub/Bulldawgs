@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#fff;color:#1f2933}
+.wrap{width:1600px;height:900px;position:relative}
+.box{position:absolute;border:2px solid #5D1725;border-radius:10px;background:#fbf6f7;padding:10px 14px;box-sizing:border-box}
+.box h3{margin:0 0 6px;font-size:21px;color:#5D1725}
+.box p{margin:2px 0;font-size:16px;line-height:1.3}
+.grp{position:absolute;border:2px dashed #8a96a3;border-radius:14px}
+.grp span{position:absolute;top:-13px;left:16px;background:#fff;padding:0 8px;font-size:16px;color:#52606d;font-weight:bold}
+.t{position:absolute;font-size:28px;font-weight:bold;left:40px;top:22px}
+.st{position:absolute;font-size:17px;left:40px;top:60px;color:#52606d}
+svg{position:absolute;left:0;top:0}
+.lbl{font-size:14px;fill:#52606d}
+</style></head><body><div class="wrap">
+<div class="t">Program Integrity Assistant: PoC architecture</div>
+<div class="st">AWS sandbox account, us-east-1. All infrastructure defined in Terraform. Staff review every answer and draft.</div>
+<svg width="1600" height="900"><defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3e4c59"/></marker></defs>
+<g stroke="#3e4c59" stroke-width="2.5" fill="none" marker-end="url(#a)">
+<path d="M190,300 L268,300"/>
+<path d="M500,240 L578,240"/>
+<path d="M500,380 L578,380"/>
+<path d="M820,215 L948,195"/>
+<path d="M820,260 L948,325"/>
+<path d="M820,400 L948,335"/>
+<path d="M820,420 L948,470"/>
+<path d="M700,480 L700,618"/>
+<path d="M115,372 L115,680 L268,680"/>
+<path d="M820,280 L948,440"/>
+<path d="M1118,700 L1082,700"/>
+<path d="M1000,618 L1000,512"/>
+</g>
+<text class="lbl" x="196" y="290">HTTPS</text>
+<text class="lbl" x="505" y="230">JWT</text>
+<text class="lbl" x="705" y="560">read sources, save history,</text>
+<text class="lbl" x="705" y="578">runbooks and versions</text>
+<text class="lbl" x="122" y="660">audio stream</text>
+<text class="lbl" x="1008" y="570">indexed into</text><text class="lbl" x="1008" y="588">the Knowledge Base</text>
+</svg>
+<div class="box" style="left:40px;top:230px;width:150px;height:140px"><h3>Staff</h3><p>Browser, keyboard, screen reader</p></div>
+<div class="box" style="left:270px;top:170px;width:230px;height:120px"><h3>AWS Amplify</h3><p>React web app: Chat and Documents pages</p></div>
+<div class="box" style="left:270px;top:320px;width:230px;height:110px"><h3>Amazon Cognito</h3><p>Staff sign-in, access tokens</p></div>
+<div class="grp" style="left:560px;top:130px;width:280px;height:370px"><span>Amazon API Gateway (authenticated)</span></div>
+<div class="box" style="left:580px;top:160px;width:240px;height:120px"><h3>Chat Lambda</h3><p>Retrieve, answer with citations, follow-up context, history</p></div>
+<div class="box" style="left:580px;top:300px;width:240px;height:180px"><h3>Runbook Lambdas</h3><p>Intake questions, planner, step drafting, code checks, edit, versions, Word export</p></div>
+<div class="grp" style="left:930px;top:130px;width:320px;height:400px"><span>Amazon Bedrock</span></div>
+<div class="box" style="left:950px;top:160px;width:280px;height:110px"><h3>Claude Sonnet 4.6</h3><p>Answers, questions, draft steps</p></div>
+<div class="box" style="left:950px;top:290px;width:280px;height:110px"><h3>Guardrails</h3><p>Prompt-attack, sensitive data, grounding checks</p></div>
+<div class="box" style="left:950px;top:420px;width:280px;height:90px"><h3>Knowledge Base</h3><p>Vector search over sources</p></div>
+<div class="box" style="left:1280px;top:160px;width:270px;height:350px;border-style:dashed"><h3>Code checks in the Lambdas</h3><p>Quotes match source word for word</p><p>Citation = source name + section</p><p>No first/second person, no unsupported "must"</p><p>Unsupported text dropped or flagged</p><p>Output labeled advisory / draft</p></div>
+<div class="box" style="left:580px;top:620px;width:500px;height:120px"><h3>Amazon S3 and Amazon DynamoDB</h3><p>S3: standardized manual chapters, dated authority records, runbook JSON/HTML/Word. DynamoDB: chat history, runbook versions, usage</p></div>
+<div class="box" style="left:270px;top:630px;width:230px;height:100px"><h3>Amazon Transcribe</h3><p>Streaming English dictation</p></div>
+<div class="box" style="left:1120px;top:640px;width:430px;height:120px;border-color:#52606d;background:#f5f7fa"><h3 style="color:#3e4c59">Offline pipeline (scripts)</h3><p>Agency drafts: extract, build, harmonize, render. Retrieval package: manual sections and public law texts</p></div>
+<div style="position:absolute;left:40px;top:820px;font-size:15px;color:#52606d">Also: AWS KMS encryption, Amazon CloudWatch logs, IAM least-privilege roles. Terraform stacks: content bucket, bedrock-dev (chat), runbook-dev. Frontend hosting (e.g. Amplify) is configured separately.</div>
+</div></body></html>

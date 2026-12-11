@@ -1,0 +1,6 @@
+# Synthetic sample. Documents named in the drafts but not provided (names only).
+- {id: agency-policy-manual, name: "Agency Policy and Procedures Manual", owner: Agency, url: null, cited_in: [PE, QA, CR], sources: [PE-0004, QA-0004, CR-0015]}
+- {id: pe-case-review-instrument, name: "Case Review Instrument", owner: Agency, url: null, cited_in: [PE], sources: [PE-0011, PE-0015]}
+- {id: ia-consumer-survey, name: "Consumer Satisfaction Survey", owner: Agency, url: null, cited_in: [IA], sources: [IA-0009]}
+- {id: qa-survey-form, name: "Quality Assurance Survey Form", owner: Agency, url: null, cited_in: [QA], sources: [QA-0008]}
+- {id: cr-review-log, name: "Monthly Review Log", owner: Agency, url: null, cited_in: [CR], sources: [CR-0008]}

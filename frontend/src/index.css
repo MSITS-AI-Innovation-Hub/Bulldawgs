@@ -1,0 +1,74 @@
+@import '@fontsource/open-sans/latin-400.css';
+@import '@fontsource/open-sans/latin-700.css';
+@import './components/ui/tokens.css';
+@import './components/ui/ui.css';
+:root {
+  font-family: var(--font-family);
+  color: var(--ink);
+  background: var(--canvas);
+  font-weight: 400;
+  line-height: 1.6;
+  font-synthesis: none;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+a {
+  color: var(--teal);
+  text-underline-offset: 3px;
+}
+:focus-visible {
+  outline: 3px solid var(--focus-ring, var(--teal));
+  outline-offset: 3px;
+}
+main:focus {
+  outline: none;
+}
+label {
+  display: block;
+  font-weight: 400;
+  margin: 1rem 0 0.35rem;
+}
+summary {
+  cursor: pointer;
+  color: var(--teal);
+  font-size: var(--text-sm);
+  padding: 0.5rem 0;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  background: var(--surface);
+  padding: 0.75rem;
+  z-index: 20;
+}
+.skip:focus {
+  top: 0.5rem;
+}
+@media (forced-colors: active) {
+  .composer {
+    border: 1px solid CanvasText;
+  }
+}

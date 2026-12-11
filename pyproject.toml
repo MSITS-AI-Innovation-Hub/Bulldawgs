@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pi-standardize"
+version = "0.1.0"
+description = "Standardizes Program Integrity drafts into the master template"
+requires-python = ">=3.11"
+dependencies = ["python-docx>=1.1", "pyyaml>=6", "jsonschema>=4"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "pillow>=10"]
+sources = ["pypdf>=5"]
+chat = ["boto3==1.44.1"]
+history-tests = ["moto[dynamodb]>=5,<6"]
+
+[project.scripts]
+pi-standardize = "pi_standardize.cli:main"
+
+[tool.setuptools]
+packages = ["pi_standardize", "chat_service", "runbook_service"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

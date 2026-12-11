@@ -1,0 +1,28 @@
+# Synthetic sample. Compliance Review draft (CR) -> division chapter.
+doc_id: CR
+title: Compliance Review
+part: division
+authority: [2-cfr-200-303]
+sections:
+  overview: ["CR-0002"]
+  roles: ["CR-0003"]
+  authority: ["CR-0004"]
+  audit_types: ["CR-0005"]
+  feedback: ["CR-0013"]
+  training: ["CR-0014"]
+processes:
+  - id: daily_review
+    name: Daily Compliance Review
+    fields:
+      objective: ["CR-0006"]
+      sampling: ["CR-0007"]
+      tools: ["CR-0008"]
+      steps: ["CR-0009..CR-0010"]
+      submission: ["CR-0011"]
+      escalation: ["CR-0012"]
+extras:
+  - heading: Records Handling
+    flags: [recommend_reference_to_agency_policy_manual]
+    blocks: ["CR-0015"]
+exclude:
+  - CR-0001

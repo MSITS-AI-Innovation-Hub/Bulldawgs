@@ -1,0 +1,113 @@
+# Master template: part1 (Introduction), division chapters and per-process blocks.
+version: 1
+part1:
+  - id: purpose_authority
+    heading: Purpose and Authority
+    required: true
+    guidance: Why Program Integrity exists, the laws that establish it, and the scope of what it reviews.
+  - id: independence
+    heading: Independence
+    required: true
+    guidance: How Program Integrity stays independent of the programs it audits, with the governing standard and statute.
+  - id: objectives
+    heading: Objectives
+    required: true
+    guidance: The outcomes Program Integrity is accountable for.
+  - id: standards_accountability
+    heading: Professional Standards and Accountability
+    required: true
+    guidance: Professional standards, ethics, and the conduct expectations shared by every division.
+  - id: organization
+    heading: Organization and Reporting Lines
+    required: true
+    guidance: The divisions, what each reviews, and who reports to whom.
+  - id: audit_types
+    heading: Audit and Review Types
+    required: true
+    guidance: The types of audit and review Program Integrity performs across all divisions.
+  - id: external_reporting
+    heading: External Reporting
+    required: true
+    guidance: Each outside body Program Integrity reports to, what is sent, and how often.
+  - id: feedback
+    heading: Feedback Systems
+    required: true
+    guidance: How results reach programs, leadership, and staff.
+  - id: training
+    heading: Training
+    required: true
+    guidance: Training Program Integrity staff attend or deliver.
+  - id: references
+    heading: References
+    required: false
+    generated: true
+    guidance: Laws and standards cited, with link and status, from template/authority_register.yaml; documents named but not provided, from template/document_register.yaml.
+division:
+  - id: overview
+    heading: Overview and Role
+    required: true
+    guidance: What the division reviews and why.
+  - id: roles
+    heading: Roles and Responsibilities
+    required: false
+    guidance: Duties of each position in the division.
+  - id: authority
+    heading: Authority
+    required: true
+    guidance: Statutes, regulations, and standards the division operates under.
+  - id: audit_types
+    heading: Audit and Review Types
+    required: true
+    guidance: Each type of audit or review the division performs.
+  - id: shared_steps
+    heading: Steps Common to All Reviews
+    required: false
+    guidance: Steps repeated in several processes, written once and referenced.
+  - id: processes
+    heading: Processes
+    required: true
+    repeat: process_block
+    guidance: One block per audit or review type.
+  - id: feedback
+    heading: Feedback
+    required: true
+    guidance: How the division returns findings to auditees and leadership.
+  - id: training
+    heading: Training
+    required: true
+    guidance: Training the division attends or helps deliver.
+  - id: extras
+    heading: Division-Specific Procedures
+    required: false
+    repeat: free_section
+    guidance: Procedures unique to the division that do not fit another section.
+  - id: references
+    heading: References
+    required: false
+    generated: true
+    guidance: Laws and standards cited, with link and status, from template/authority_register.yaml; documents named but not provided, from template/document_register.yaml.
+process_block:
+  - id: objective
+    heading: "Objective: What the Auditor Looks For"
+    required: true
+    guidance: The purpose of the review and the items the auditor checks.
+  - id: sampling
+    heading: Sampling Process
+    required: true
+    guidance: How cases or contacts are selected, including counts and statuses.
+  - id: tools
+    heading: Tools and Instruments
+    required: true
+    guidance: Manuals, instruments, forms, and systems used.
+  - id: steps
+    heading: Procedure Steps
+    required: true
+    guidance: The actions taken, in order.
+  - id: submission
+    heading: Submission and Reporting
+    required: true
+    guidance: What is produced, who receives it, and in what order.
+  - id: escalation
+    heading: Escalation
+    required: false
+    guidance: Who is contacted when an issue exceeds the auditor's scope.

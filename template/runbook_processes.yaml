@@ -1,0 +1,53 @@
+# Synthetic sample process catalog for the runbook generator. Keys are relative to retrieval/dev/.
+# law_table: governs = always used; ask = used only when the requester confirms.
+
+divisions:
+  PE:
+    label: Program Evaluation
+    common: [manual/PE-shared_steps.md, manual/PE-overview.md, manual/PE-feedback.md]
+    law_scope: ["State Code Ann. §10-20", "State Admin. Code R."]
+    law_files: [authority/state-admin-rule-1.md, authority/state-code-10-20-9.md]
+    law_table:
+      - {prefix: "State Code Ann. §10-20-9", applies: governs, note: "Independence; named in the Program Evaluation authority section."}
+      - {prefix: "State Admin. Code R.", applies: governs, note: "Program Integrity authority rule."}
+      - {prefix: "State Code Ann. §10-20", applies: ask, note: "the internal audit duties of State Code Ann. 10-20 (audit standards, confidential reports, written responses to findings)"}
+    processes:
+      - {id: pe_program_a, title: "Routine Case Review of Program A", manual: [manual/PE-process-1.md]}
+      - {id: pe_program_b, title: "Routine Case Review of Program B", manual: [manual/PE-process-2.md]}
+      - {id: pe_specialty, title: "Specialty Reviews", manual: [manual/PE-process-3.md]}
+  IA:
+    label: Internal Audit
+    common: [manual/IA-roles.md, manual/IA-overview.md, manual/IA-feedback.md]
+    law_scope: ["2 CFR", "State Code Ann. §10-20", "State Admin. Code R."]
+    law_files: [authority/state-admin-rule-1.md, authority/state-code-10-20-17.md]
+    law_table:
+      - {prefix: "State Code Ann. §10-20", applies: governs, note: "Internal audit statute; named in the Internal Audit authority section."}
+      - {prefix: "State Admin. Code R.", applies: governs, note: "Program Integrity authority rule."}
+      - {prefix: "2 CFR", applies: governs, note: "Uniform Guidance for federal awards; named in the Internal Audit authority section."}
+    processes:
+      - {id: ia_satisfaction_calls, title: "Consumer Satisfaction Calls", manual: [manual/IA-process-1.md]}
+      - {id: ia_routine, title: "Routine Audits", manual: [manual/IA-process-2.md]}
+      - {id: ia_specialty, title: "Specialty Audits", manual: [manual/IA-process-3.md]}
+  QA:
+    label: Quality Assurance
+    common: [manual/QA-roles.md, manual/QA-overview.md, manual/QA-feedback.md]
+    law_scope: ["State Code Ann. §10-20", "State Admin. Code R."]
+    law_files: [authority/state-admin-rule-1.md]
+    law_table:
+      - {prefix: "State Code Ann. §10-20", applies: governs, note: "Named in the Quality Assurance authority section."}
+      - {prefix: "State Admin. Code R.", applies: governs, note: "Program Integrity authority rule."}
+    processes:
+      - {id: qa_surveys, title: "Quality Assurance Surveys", manual: [manual/QA-process-1.md]}
+      - {id: qa_specialty, title: "Specialty Audit Requests", manual: [manual/QA-process-2.md]}
+  CR:
+    label: Compliance Review
+    common: [manual/CR-roles.md, manual/CR-overview.md, manual/CR-feedback.md]
+    law_scope: ["2 CFR", "State Code Ann. §10-20"]
+    law_files: [authority/2-cfr-200-303.md]
+    law_table:
+      - {prefix: "2 CFR", applies: governs, note: "Internal controls over federal awards."}
+      - {prefix: "State Code Ann. §10-20", applies: ask, note: "the internal audit duties of State Code Ann. 10-20 (audit standards, confidential reports, written responses to findings)"}
+    processes:
+      - {id: cr_daily_review, title: "Daily Compliance Review", manual: [manual/CR-process-1.md]}
+      - {id: cr_timeliness, title: "Timeliness Checks (Periodic Reviews)", manual: [manual/CR-process-2.md]}
+      - {id: cr_monthly_report, title: "Monthly Compliance Report", manual: [manual/CR-process-3.md]}

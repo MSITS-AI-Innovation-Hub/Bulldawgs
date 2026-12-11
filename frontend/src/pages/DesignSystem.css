@@ -1,0 +1,37 @@
+.design-system,
+.design-grid {
+  display: grid;
+  gap: var(--card-padding);
+}
+.design-system > h1 {
+  margin-bottom: 0;
+}
+.design-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  align-items: start;
+}
+.design-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.design-colors {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+.design-colors li {
+  display: grid;
+  gap: 0.25rem;
+}
+.design-colors span {
+  height: 2.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.design-colors code {
+  color: var(--muted);
+  font-size: var(--text-sm);
+}

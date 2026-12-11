@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Standardized chapter",
+  "type": "object",
+  "required": ["doc_id", "title", "authority", "sections", "processes", "extras"],
+  "properties": {
+    "doc_id": {"type": "string"},
+    "title": {"type": "string"},
+    "part": {"enum": ["part1", "division"]},
+    "authority": {"type": "array", "items": {"type": "string"}},
+    "sections": {"type": "object", "additionalProperties": {"$ref": "#/$defs/field"}},
+    "shared_steps": {"type": "object", "additionalProperties": {"$ref": "#/$defs/statements"}},
+    "processes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "fields"],
+        "properties": {
+          "id": {"type": "string"},
+          "name": {"type": "string"},
+          "authority": {"type": "array", "items": {"type": "string"}},
+          "fields": {"type": "object", "additionalProperties": {"$ref": "#/$defs/field"}}
+        }
+      }
+    },
+    "extras": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["heading", "statements"],
+        "properties": {
+          "heading": {"type": "string"},
+          "flags": {"type": "array", "items": {"type": "string"}},
+          "statements": {"$ref": "#/$defs/statements"}
+        }
+      }
+    },
+    "unmapped": {"type": "array", "items": {"type": "string"}}
+  },
+  "$defs": {
+    "field": {
+      "oneOf": [
+        {"$ref": "#/$defs/statements"},
+        {"type": "object", "required": ["ref"], "properties": {"ref": {"type": "string"}}, "additionalProperties": false},
+        {"const": "not_applicable"}
+      ]
+    },
+    "statements": {"type": "array", "items": {"$ref": "#/$defs/statement"}},
+    "statement": {
+      "type": "object",
+      "required": ["id", "text", "source", "status", "citations", "flags"],
+      "properties": {
+        "id": {"type": "string"},
+        "text": {"type": "string"},
+        "kind": {"type": "string"},
+        "source": {"type": ["string", "null"]},
+        "status": {"enum": ["verbatim", "edited", "new"]},
+        "original_text": {"type": ["string", "null"]},
+        "citations": {"type": "array", "items": {"type": "string"}},
+        "flags": {"type": "array", "items": {"type": "string"}},
+        "role": {"enum": ["label", "bullet"]}
+      },
+      "allOf": [
+        {"if": {"properties": {"status": {"const": "new"}}},
+         "then": {"properties": {"flags": {"contains": {"const": "needs_agency_review"}}}},
+         "else": {"properties": {"source": {"type": "string"}}}}
+      ]
+    }
+  }
+}

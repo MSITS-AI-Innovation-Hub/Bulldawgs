@@ -1,0 +1,12 @@
+# Synthetic sample. State entries are fictional; federal entries are public examples.
+- {id: state-code-10-20, citation: "State Code Ann. §10-20", title: "Agency internal audit program (fictional)", url: null, status: current, replaced_by: null, retrieved: null}
+- {id: state-code-10-20-9, citation: "State Code Ann. §10-20-9", title: "Internal audit staff; independence (fictional)", url: null, status: current, replaced_by: null, retrieved: null}
+- {id: state-code-10-20-17, citation: "State Code Ann. §10-20-17", title: "Confidentiality; access to records (fictional)", url: null, status: current, replaced_by: null, retrieved: null}
+- {id: state-admin-rule-1, citation: "State Admin. Code R. 1-1", title: "Program Integrity authority (fictional)", url: null, status: current, replaced_by: null, retrieved: null}
+- {id: 2-cfr-200, citation: "2 CFR Part 200", title: "Uniform administrative requirements for federal awards", url: "https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200", status: current, replaced_by: null, retrieved: null}
+- {id: 2-cfr-200-1, citation: "2 CFR §200.1", title: "Definitions (Internal control for recipients and subrecipients)", url: "https://www.ecfr.gov/current/title-2/section-200.1", status: current, replaced_by: null, retrieved: null}
+- {id: 2-cfr-200-61, citation: "2 CFR §200.61", title: "Internal controls (definition)", url: "https://www.ecfr.gov/current/title-2/section-200.1", status: outdated, replaced_by: 2-cfr-200-1, retrieved: null, note: "Removed effective 2021-02-22"}
+- {id: 2-cfr-200-303, citation: "2 CFR §200.303", title: "Internal controls", url: "https://www.ecfr.gov/current/title-2/section-200.303", status: current, replaced_by: null, retrieved: null}
+- {id: iia-1110, citation: "IIA Standard 1110", title: "Organizational Independence", url: null, status: reference_only, replaced_by: null, retrieved: null, note: "Original agency reference; full text not supplied. No replacement mapping is authorized."}
+- {id: iia-code-of-ethics-2017, citation: "IIA Code of Ethics", title: "Code of Ethics", url: null, status: reference_only, replaced_by: null, retrieved: null, note: "Original agency reference; full text not supplied. No replacement mapping is authorized."}
+- {id: state-admin-rule-9, citation: "State Admin. Code R. 1-9", title: "Restricted review codes (fictional)", url: null, status: not_public, replaced_by: null, retrieved: null}

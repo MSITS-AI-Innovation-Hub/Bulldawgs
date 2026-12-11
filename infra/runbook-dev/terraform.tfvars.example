@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars (gitignored) and fill in from `terraform -chdir=infra/bedrock-dev output`.
+knowledge_base_id = "EXAMPLEKBID"
+guardrail_id      = "exampleguardrail"
+guardrail_version = "1"
+user_pool_id      = "us-east-1_EXAMPLE"
+client_id         = "example-client-id"
+
+# Browser origins allowed to call the API (local development plus your hosted frontend, if any).
+allowed_origins = ["http://localhost:5173", "http://localhost:3000"]
+
+# Optional: IAM permissions boundary required by your sandbox account.
+# permissions_boundary_name = "ExampleBoundary"
